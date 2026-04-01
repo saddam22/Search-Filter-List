@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <div class="p-6 max-w-2xl mx-auto">
+        <h1 class="text-2xl font-bold mb-4">Search & Filter List</h1>
+
+        <!--Search Bar-->
+        <input id="searchInput" type="text" placeholder="Search....." class="w-full p-2 mb-4 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-400">
+
+        <!-- Category Filter -->
+        <div class="mb-4 flex gap-2 flex-wrap">
+            <button class="filter-btn px-3 py-1 bg-blue-100 text-blue-700 rounded" data-category="all">All</button>
+            <button class="filter-btn px-3 py-1 bg-blue-100 text-blue-700 rounded" data-category="fruit">Fruit</button>
+            <button class="filter-btn px-3 py-1 bg-blue-100 text-blue-700 rounded" data-category="vegetable">Vegetable</button>
+            <button class="filter-btn px-3 py-1 bg-blue-100 text-blue-700 rounded" data-category="dairy">Dairy</button>
+        </div>
+
+        <!--List-->
+        <ul id="itemList" class="space-y-2">
+            <li class="item p-2 border rounded" data-category="fruit">Apple</li>
+            <li class="item p-2 border rounded" data-category="fruit">Banana</li>
+            <li class="item p-2 border rounded" data-category="vegetable">Carrot</li>
+            <li class="item p-2 border rounded" data-category="dairy">Milk</li>
+            <li class="item p-2 border rounded" data-category="vegetable">Spinach</li>
+            <li class="item p-2 border rounded" data-category="dairy">Cheese</li>
+        </ul>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
